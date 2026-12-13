@@ -1,10 +1,10 @@
-[![DOI](https://zenodo.org/badge/1267307148.svg)](https://doi.org/10.5281/zenodo.20666381)
 
-# YieldFusionAI
+
+# MultiFusionAI
 
 **An explainable multi-modal spatio-temporal platform for pre-harvest crop-yield forecasting.**
 
-YieldFusionAI combines Sentinel-2 Level-2A reflectance sequences, pretrained **NASA/IBM Prithvi-EO 2.0** Earth-observation embeddings (`ibm-nasa-geospatial/Prithvi-EO-2.0-100M-TL`, Apache-2.0), daily NASA POWER weather, ISRIC SoilGrids soil properties, and crop/season metadata across spatiotemporal neural networks (`YieldNet-ST`, `PrithviYieldFusionNet`) and tabular ML baselines (`XGBoost`, `RandomForest`, `SVR`, `RidgeCV`).
+MultiFusionAI combines Sentinel-2 Level-2A reflectance sequences, pretrained **NASA/IBM Prithvi-EO 2.0** Earth-observation embeddings (`ibm-nasa-geospatial/Prithvi-EO-2.0-100M-TL`, Apache-2.0), daily NASA POWER weather, ISRIC SoilGrids soil properties, and crop/season metadata across spatiotemporal neural networks (`YieldNet-ST`, `PrithviYieldFusionNet`) and tabular ML baselines (`XGBoost`, `RandomForest`, `SVR`, `RidgeCV`).
 
 ---
 
@@ -95,15 +95,3 @@ python scripts/acquire_punjab_rice.py --year-min 2017 --year-max 2022
 - **Spatial Generalisation:** Within Punjab alone (`22` districts), contiguous geographic blocking still yields negative `R²` (`-0.219` to `-1.231`) due to sub-regional yield-level differences. Expanding to **Punjab + Haryana (`252` samples, `42` districts)** enables positive contiguous GeoBlock `R² = +0.202` for `Prithvi_Ridge` (`+0.154` for `SpatialInv_XGBoost` vs `+0.071` for baseline), while zero-shot cross-state transfer remains limited by a `~0.99 t/ha` state-level yield gap.
 - **District-Level Labels:** Official APY district yields paired with 640 m × 640 m centroid patches represent regional exploratory validation, not parcel-level yield accuracy.
 
----
-
-## Citation
-
-```bibtex
-@software{YieldFusionAI2026,
-  title={YieldFusionAI: An Explainable Multi-Season Spatio-Temporal Deep Learning Framework for Accurate Crop Yield Forecasting},
-  author={yedukondalu}
-}
-```
-
-License: MIT. DOI: [10.5281/zenodo.20666381](https://doi.org/10.5281/zenodo.20666381).
