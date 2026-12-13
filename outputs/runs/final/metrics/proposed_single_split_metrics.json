@@ -1,0 +1,172 @@
+{
+  "evaluation_split_id": "9526fac9c408b1bb",
+  "validation_strategy": "temporal",
+  "data_source": [
+    "real_official_apy"
+  ],
+  "selected_environmental_features": [
+    "weather_temperature_mean_c",
+    "weather_humidity_pct",
+    "weather_solar_radiation_mj",
+    "soil_phh2o_0_5cm",
+    "soil_soc_0_5cm",
+    "soil_clay_0_5cm",
+    "crop_phenology_NDVI_amplitude",
+    "crop_phenology_NDRE_amplitude",
+    "crop_phenology_NDMI_peak",
+    "crop_phenology_NDMI_amplitude",
+    "crop_phenology_NDMI_peak_time",
+    "crop_phenology_NDMI_greenup_slope"
+  ],
+  "sample_counts": {
+    "train": 66,
+    "validation": 22,
+    "calibration": 22,
+    "test": 22
+  },
+  "partitions": {
+    "train": {
+      "samples": 66,
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "regions": [
+        "Punjab:27",
+        "Punjab:28",
+        "Punjab:29",
+        "Punjab:30",
+        "Punjab:31",
+        "Punjab:32",
+        "Punjab:33",
+        "Punjab:34",
+        "Punjab:35",
+        "Punjab:36",
+        "Punjab:37",
+        "Punjab:38",
+        "Punjab:39",
+        "Punjab:40",
+        "Punjab:41",
+        "Punjab:42",
+        "Punjab:43",
+        "Punjab:605",
+        "Punjab:608",
+        "Punjab:609",
+        "Punjab:651",
+        "Punjab:662"
+      ]
+    },
+    "validation": {
+      "samples": 22,
+      "years": [
+        2020
+      ],
+      "regions": [
+        "Punjab:27",
+        "Punjab:28",
+        "Punjab:29",
+        "Punjab:30",
+        "Punjab:31",
+        "Punjab:32",
+        "Punjab:33",
+        "Punjab:34",
+        "Punjab:35",
+        "Punjab:36",
+        "Punjab:37",
+        "Punjab:38",
+        "Punjab:39",
+        "Punjab:40",
+        "Punjab:41",
+        "Punjab:42",
+        "Punjab:43",
+        "Punjab:605",
+        "Punjab:608",
+        "Punjab:609",
+        "Punjab:651",
+        "Punjab:662"
+      ]
+    },
+    "calibration": {
+      "samples": 22,
+      "years": [
+        2021
+      ],
+      "regions": [
+        "Punjab:27",
+        "Punjab:28",
+        "Punjab:29",
+        "Punjab:30",
+        "Punjab:31",
+        "Punjab:32",
+        "Punjab:33",
+        "Punjab:34",
+        "Punjab:35",
+        "Punjab:36",
+        "Punjab:37",
+        "Punjab:38",
+        "Punjab:39",
+        "Punjab:40",
+        "Punjab:41",
+        "Punjab:42",
+        "Punjab:43",
+        "Punjab:605",
+        "Punjab:608",
+        "Punjab:609",
+        "Punjab:651",
+        "Punjab:662"
+      ]
+    },
+    "test": {
+      "samples": 22,
+      "years": [
+        2022
+      ],
+      "regions": [
+        "Punjab:27",
+        "Punjab:28",
+        "Punjab:29",
+        "Punjab:30",
+        "Punjab:31",
+        "Punjab:32",
+        "Punjab:33",
+        "Punjab:34",
+        "Punjab:35",
+        "Punjab:36",
+        "Punjab:37",
+        "Punjab:38",
+        "Punjab:39",
+        "Punjab:40",
+        "Punjab:41",
+        "Punjab:42",
+        "Punjab:43",
+        "Punjab:605",
+        "Punjab:608",
+        "Punjab:609",
+        "Punjab:651",
+        "Punjab:662"
+      ]
+    }
+  },
+  "raw": {
+    "RMSE": 0.683280764182036,
+    "MAE": 0.5539195537567139,
+    "R2": 0.031164050102233887,
+    "MAPE": 13.624650001525879,
+    "WAPE": 13.437234878540039
+  },
+  "calibrated": {
+    "RMSE": 0.7267610832290433,
+    "MAE": 0.6079714894294739,
+    "R2": -0.09606218338012695,
+    "MAPE": 16.458839416503906,
+    "WAPE": 14.748452186584473
+  },
+  "uncertainty": {
+    "target_coverage": 0.9,
+    "calibration_quantile": 1.0057457484325922,
+    "calibration_samples": 22,
+    "Coverage": 0.8181818181818182,
+    "MeanIntervalWidth": 1.711685277912202
+  }
+}

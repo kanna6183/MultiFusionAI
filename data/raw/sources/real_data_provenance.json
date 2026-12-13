@@ -1,0 +1,40 @@
+{
+  "study_area": "Punjab, India",
+  "crop": "rice",
+  "season": "kharif",
+  "years_requested": [
+    2017,
+    2022
+  ],
+  "years_in_manifest": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "samples": 132,
+  "districts": 22,
+  "samples_by_year": {
+    "2017": 22,
+    "2018": 22,
+    "2019": 22,
+    "2020": 22,
+    "2021": 22,
+    "2022": 22
+  },
+  "expected_matched_label_samples": 132,
+  "excluded_incomplete_satellite_samples": 0,
+  "excluded_unmatched_boundary_regions": 1,
+  "average_l2a_acquisitions_per_sample": 5.0,
+  "yield_source": "https://data.desagri.gov.in/website/apy-query-report-web",
+  "boundary_source": "geoBoundaries current gbOpen India ADM2, boundary year 2021, ODbL 1.0",
+  "weather_source": "https://power.larc.nasa.gov/api/temporal/daily/point",
+  "soil_source": "https://docs.isric.org/globaldata/soilgrids/wcs.html",
+  "satellite_source": "https://planetarycomputer.microsoft.com/api/stac/v1",
+  "satellite_item_failures": [],
+  "satellite_item_failure_count": 0,
+  "forecast_timing_note": "The June-November input window overlaps Punjab paddy harvesting; this is a season-end yield-estimation pilot, not a pre-harvest forecast evaluation.",
+  "district_level_label_note": "Official district yield labels are paired with district-centroid patches; they are not parcel-level yield labels or a crop-mask-verified district mean."
+}

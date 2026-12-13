@@ -1,0 +1,58 @@
+{
+  "project": "YieldFusionAI",
+  "python_version": "3.11.9",
+  "baseline_preserved_dir": "outputs/runs/final",
+  "portable_models_dir": "outputs/runs/final/models_portable",
+  "datasets": {
+    "punjab_pilot": {
+      "manifest": "data/raw/manifest.csv",
+      "samples": 132,
+      "districts": 22,
+      "years": [2017, 2018, 2019, 2020, 2021, 2022],
+      "crop": "rice",
+      "season": "kharif",
+      "daily_weather_cache": "data/raw/sources/punjab_rice_weather_daily_2017_2022.csv"
+    },
+    "haryana_expansion": {
+      "manifest": "data/raw_haryana/manifest.csv",
+      "samples": 120,
+      "districts": 20,
+      "years": [2017, 2018, 2019, 2020, 2021, 2022],
+      "crop": "rice",
+      "season": "kharif"
+    }
+  },
+  "foundation_model": {
+    "repo_id": "ibm-nasa-geospatial/Prithvi-EO-2.0-100M-TL",
+    "checkpoint_file": "Prithvi_EO_V2_100M_TL.pt",
+    "license": "Apache-2.0",
+    "paper_id": "arXiv:2412.02732",
+    "bands_mapped": ["B2->HLS_B02", "B3->HLS_B03", "B4->HLS_B04", "B8A->HLS_B05", "B11->HLS_B06", "B12->HLS_B07"],
+    "num_frames": 4,
+    "target_size": 64,
+    "embed_dim": 768,
+    "hls_mean": [1087.0, 1342.0, 1433.0, 2734.0, 1958.0, 1363.0],
+    "hls_std": [2248.0, 2179.0, 2178.0, 1850.0, 1242.0, 1049.0]
+  },
+  "preharvest_horizons": {
+    "early_aug15": {"cutoff_mm_dd": "08-15", "approx_lead_days": 60, "stage": "Active tillering / vegetative"},
+    "mid_aug31": {"cutoff_mm_dd": "08-31", "approx_lead_days": 45, "stage": "Panicle initiation / booting"},
+    "late_sep30": {"cutoff_mm_dd": "09-30", "approx_lead_days": 15, "stage": "Heading / flowering / grain-filling"},
+    "season_end": {"cutoff_mm_dd": "11-30", "approx_lead_days": 0, "stage": "Maturity / harvest reference"}
+  },
+  "experiments": {
+    "random_seeds": [42, 43, 44],
+    "phase2_output_dir": "outputs/runs/phase2_prithvi",
+    "phase3_output_dir": "outputs/runs/phase3_spatial",
+    "phase4_output_dir": "outputs/runs/phase4_preharvest",
+    "phase5_output_dir": "outputs/runs/phase5_ablation"
+  },
+  "reproduce_commands": {
+    "phase1_inference_check": "python -m src.inference --export-portable --save-sample-predictions outputs/runs/phase1_validation/sample_predictions.csv",
+    "phase2_prithvi": "python -m src.experiments --phase phase2 --epochs 35",
+    "phase3_spatial": "python -m src.experiments --phase phase3 --epochs 25",
+    "phase4_preharvest": "python -m src.experiments --phase phase4 --epochs 25",
+    "phase5_ablation": "python -m src.experiments --phase phase5 --epochs 35",
+    "unit_tests": "python -m unittest discover -s tests -v"
+  }
+}

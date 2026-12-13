@@ -1,0 +1,17 @@
+{
+  "split_id": "9526fac9c408b1bb",
+  "validation_strategy": "temporal",
+  "prediction_sources_for_split": [
+    "RandomForest",
+    "SVR",
+    "XGBoost",
+    "YieldNet-ST"
+  ],
+  "comparison_models": [
+    "YieldNet-ST (raw)",
+    "YieldNet-ST (calibrated)",
+    "RandomForest",
+    "SVR",
+    "XGBoost"
+  ]
+}

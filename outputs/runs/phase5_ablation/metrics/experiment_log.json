@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-13T22:02:59",
+  "random_seeds": [
+    42,
+    43,
+    44
+  ],
+  "dataset_samples": 132,
+  "prithvi_checkpoint": "ibm-nasa-geospatial/Prithvi-EO-2.0-100M-TL",
+  "prithvi_license": "Apache-2.0",
+  "tf_version": "2.22.0",
+  "epochs": 35,
+  "ablation_count": 20
+}

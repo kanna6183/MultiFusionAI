@@ -1,0 +1,18 @@
+{
+  "selection_method": "mutual information fitted on training partition only",
+  "selected_count": 12,
+  "selected_features_and_scores": {
+    "weather_temperature_mean_c": 0.10975414766609282,
+    "weather_humidity_pct": 0.061212745358958376,
+    "weather_solar_radiation_mj": 0.07673863473581832,
+    "soil_phh2o_0_5cm": 0.2792739345775046,
+    "soil_soc_0_5cm": 0.17030927654089822,
+    "soil_clay_0_5cm": 0.1884346712441416,
+    "crop_phenology_NDVI_amplitude": 0.08518611898557493,
+    "crop_phenology_NDRE_amplitude": 0.06134008883144393,
+    "crop_phenology_NDMI_peak": 0.13412678380897924,
+    "crop_phenology_NDMI_amplitude": 0.06048976211416246,
+    "crop_phenology_NDMI_peak_time": 0.05054188317904629,
+    "crop_phenology_NDMI_greenup_slope": 0.07204149408898486
+  }
+}

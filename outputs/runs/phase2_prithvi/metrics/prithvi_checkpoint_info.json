@@ -1,0 +1,44 @@
+{
+  "repo_id": "ibm-nasa-geospatial/Prithvi-EO-2.0-100M-TL",
+  "checkpoint_file": "Prithvi_EO_V2_100M_TL.pt",
+  "license": "Apache-2.0",
+  "paper_id": "arXiv:2412.02732",
+  "embed_dim": 768,
+  "num_frames": 4,
+  "patch_size": [
+    1,
+    16,
+    16
+  ],
+  "target_size": 64,
+  "bands_mapped": [
+    "B2->HLS_B02_Blue",
+    "B3->HLS_B03_Green",
+    "B4->HLS_B04_Red",
+    "B8A->HLS_B05_NarrowNIR",
+    "B11->HLS_B06_SWIR1",
+    "B12->HLS_B07_SWIR2"
+  ],
+  "mean": [
+    1087.0,
+    1342.0,
+    1433.0,
+    2734.0,
+    1958.0,
+    1363.0
+  ],
+  "std": [
+    2248.0,
+    2179.0,
+    2178.0,
+    1850.0,
+    1242.0,
+    1049.0
+  ],
+  "coords_encoding": [
+    "time",
+    "location"
+  ],
+  "device": "cpu",
+  "unexpected_keys": []
+}
